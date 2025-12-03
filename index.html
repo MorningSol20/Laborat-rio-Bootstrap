@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Laboratório Bootstrap</title>
+</head>
+
+<body class="bg-primary">
+    <header>
+        <nav class="navbar navbar-expand-md p-4">
+            <div class="container-fluid">
+                <div class="navbar-brand d-flex align-items-center">
+                    <i class="fa-solid fa-table-cells text-light"></i><a class="navbar-brand text-light fw-bold"
+                        href="#">Logo</a>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars text-light"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav fw-medium">
+                        <li class="nav-item">
+                            <a class="nav-link text-light" aria-current="page" href="#">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Valores</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Soluções</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light">Equipe</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-light dropdown-toggle" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                categorias
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item text-primary fw-medium" href="#">1ª categoria</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-primary fw-medium" href="#">2ª categoria</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-primary fw-medium" href="#">3ª categoria</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-fluid bg-light z-1 p-4">
+        <section class="container">
+            <div class="row d-flex flex-column-reverse flex-lg-row mx-auto align-items-center justify-content-center">
+                <div class="col-sm-12 mb-5 col-lg-6">
+                    <h1 class="display-5 text-primary mt-5 fw-medium">Soluções modernas para o crescimento da sua
+                        empresa</h1>
+                    <p class="lead fs-3">Somos uma equipe de desenvolvedores talentosos criando projetos inovadores.</p>
+                    <button class="btn btn-primary">Mais informações <i
+                            class="fa-solid fa-arrow-right text-light"></i></button>
+                </div>
+                <div class="col-sm-12 col-lg-6 justify-content-center d-flex">
+                    <img src="./images/casal.png" class="img-fluid" alt="Casal high five" title="Image from Pexels"
+                        width="500">
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="row d-flex flex-column-reverse flex-lg-row mx-auto align-items-center justify-content-center">
+                <div class="col-sm-12 col-lg-6 d-flex flex-column align-items-start">
+                    <h2 class="h2 text-primary mt-5">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Perferendis odit facilis inventore.</h2>
+                    <p class="lead fs-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores numquam ex
+                        adipisci et autem totam beatae accusantium incidunt rem vero est dicta sint cupiditate animi
+                        ipsa placeat libero, optio nihil?</p>
+                    <button class="btn btn-primary my-3">Conheça nossa equipe <i
+                            class="fa-solid fa-arrow-right text-light"></i></button>
+                </div>
+                <div class="col-sm-12 col-lg-6 justify-content-center d-flex p-4">
+                    <img src="./images/equipe.jpg" class="img-fluid" alt="Equipe reunida" title="Image from Pexels">
+                </div>
+            </div>
+        </section>
+
+        <article class="container text-center my-4">
+            <p class="lead text-primary fs-3 fw-medium">Soluções</p>
+            <h2 class="h2 text-primary mb-4">Veja o que podemos fazer por sua empresa</h2>
+            <div class="row g-4">
+                <div class="col-sm-12 col-md-6 col-lg-4 d-flex flex-column align-items-center text-center">
+                    <div class="card">
+                        <h2 class="card-header"><i class="fa-solid fa-shield-halved text-primary"></i></h2>
+                        <div class="card-body">
+                            <h5 class="card-title">Lorem ipsum</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                consequuntur rem in saepe nulla, optio vero officia fugiat magnam explicabo soluta autem
+                                sequi, quasi perspiciatis dolorum minus quia maiores exercitationem?
+                            </p>
+                            <a href="#" class="btn btn-primary">Mais informações</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 d-flex flex-column align-items-center text-center">
+                    <div class="card">
+                        <h2 class="card-header"><i class="fa-solid fa-code text-primary"></i></h2>
+                        <div class="card-body">
+                            <h5 class="card-title">Lorem ipsum</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                consequuntur rem in saepe nulla, optio vero officia fugiat magnam explicabo soluta autem
+                                sequi, quasi perspiciatis dolorum minus quia maiores exercitationem?
+                            </p>
+                            <a href="#" class="btn btn-primary">Mais informações</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 d-flex flex-column align-items-center text-center">
+                    <div class="card">
+                        <h2 class="card-header"><i class="fa-solid fa-database text-primary fs-1"></i></h2>
+                        <div class="card-body">
+                            <h5 class="card-title">Lorem ipsum</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                consequuntur rem in saepe nulla, optio vero officia fugiat magnam explicabo soluta autem
+                                sequi, quasi perspiciatis dolorum minus quia maiores exercitationem?
+                            </p>
+                            <a href="#" class="btn btn-primary">Mais informações</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 d-flex flex-column align-items-center text-center">
+                    <div class="card">
+                        <h2 class="card-header"><i class="fa-solid fa-coins text-primary fs-1"></i></h2>
+                        <div class="card-body">
+                            <h5 class="card-title">Lorem ipsum</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                consequuntur rem in saepe nulla, optio vero officia fugiat magnam explicabo soluta autem
+                                sequi, quasi perspiciatis dolorum minus quia maiores exercitationem?
+                            </p>
+                            <a href="#" class="btn btn-primary">Mais informações</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 d-flex flex-column align-items-center text-center">
+                    <div class="card">
+                        <h2 class="card-header"><i class="fa-solid fa-building text-primary fs-1"></i></h2>
+                        <div class="card-body">
+                            <h5 class="card-title">Lorem ipsum</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                consequuntur rem in saepe nulla, optio vero officia fugiat magnam explicabo soluta autem
+                                sequi, quasi perspiciatis dolorum minus quia maiores exercitationem?
+                            </p>
+                            <a href="#" class="btn btn-primary">Mais informações</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 d-flex flex-column align-items-center text-center">
+                    <div class="card">
+                        <h2 class="card-header"><i class="fa-solid fa-share-nodes text-primary fs-1"></i></h2>
+                        <div class="card-body">
+                            <h5 class="card-title">Lorem ipsum</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                consequuntur rem in saepe nulla, optio vero officia fugiat magnam explicabo soluta autem
+                                sequi, quasi perspiciatis dolorum minus quia maiores exercitationem?
+                            </p>
+                            <a href="#" class="btn btn-primary">Mais informações</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <section class="container text-center my-4">
+            <p class="lead text-primary fs-3 fw-medium">Equipe</p>
+            <h2 class="h2 text-primary mb-4">Esse é o nosso time</h2>
+            <div class="row g-4 carousel-mobile">
+                <div class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="./images/mulher_1.jpg" class="card-img-top" alt="Foto de perfil"
+                            title="Imagens ilustrativas">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Paula</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <a href="https://www.linkedin.com/in/moronirsol/" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/MorningSol20" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer" class="card-link"><i
+                                    class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="./images/homem_2.jpg" class="card-img-top" alt="Foto de Anna Pou"
+                            title="Imagens ilustrativas">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Paula</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <a href="https://www.linkedin.com/in/moronirsol/" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/MorningSol20" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer" class="card-link"><i
+                                    class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="./images/homem_1.jpg" class="card-img-top" alt="Foto de Tony Schnagl"
+                            title="Imagens ilustrativas">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Paula</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <a href="https://www.linkedin.com/in/moronirsol/" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/MorningSol20" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer" class="card-link"><i
+                                    class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="./images/mulher_2.jpg" class="card-img-top" alt="Foto de George Milton"
+                            title="Imagens ilustrativas">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Paula</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <a href="https://www.linkedin.com/in/moronirsol/" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/MorningSol20" target="_blank" rel="noopener noreferrer"
+                                class="card-link"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer" class="card-link"><i
+                                    class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container-fluid bg-primary text-light pt-4 pb-2 text-center d-flex flex-column align-items-center w-80">
+        <p class="lead text-light fs-3 fw-normal">Equipe</p>
+        <h3 class="h2 text-light mb-4 fw-normal">Veja como você pode falar conosco</h3>
+        <div class="container row">
+            <div class="col-lg-6">
+                <div class="row">
+                    <div class="col-sm-6 d-flex justify-content-center my-3">
+                        <div class="card bg-primary  border-0">
+                            <div class="card-body text-light fw-bold">
+                                <i class="card-subtitle mb-2 fa-solid fa-location-dot"></i>
+                                <h5 class="card-title">Endereço</h5>
+                                <p class="card-text">Av. Paulista, 546 <br>São Paulo, Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 d-flex justify-content-center my-3">
+                        <div class="card bg-primary  border-0"">
+                            <div class="card-body text-light fw-bold">
+                                <i class="card-subtitle mb-2 fa-solid fa-phone"></i>
+                                <h5 class="card-title">Telefone</h5>
+                                <p class="card-text">(11) 1234-5678<br>(13) 98564-0000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-6 d-flex justify-content-center my-3">
+                        <div class="card bg-primary  border-0">
+                            <div class="card-body text-light fw-bold">
+                                <i class="card-subtitle mb-2 fa-solid fa-envelope"></i>
+                                <h5 class="card-title">Email</h5>
+                                <p class="card-text">contato@exemplo.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 d-flex justify-content-center my-3">
+                        <div class="card bg-primary border-0">
+                            <div class="card-body text-light fw-bold">
+                                <i class="card-subtitle mb-2 fa-solid fa-clock"></i>
+                                <h5 class="card-title">Atendimento</h5>
+                                <p class="card-text">Segunda - Sexta <br> 09:00h - 18:00h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <form class="form-floating">
+                    <div class="row">
+                        <div class="col-lg-6 d-flex justify-content-start gap-3">
+                            <div class="form-floating w-100">
+                                <textarea class="form-control my-3 text-dark" placeholder="Seu nome"
+                                    id="floatingTextarea1"></textarea>
+                                <label for="floatingTextarea1" class="text-dark">Nome</label>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 d-flex justify-content-end gap-3">
+                            <div class="form-floating w-100">
+                                <input type="email" class="form-control my-3 text-dark" id="floatingInputValue1"
+                                    placeholder="name@example.com">
+                                <label for="floatingInputValue1" class="text-dark">Email</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-6 d-flex justify-content-start gap-3">
+                            <div class="form-floating w-100">
+                                <input type="email" class="form-control my-3 text-dark" id="floatingInputValue2"
+                                    placeholder="(xx) 99999-9999">
+                                <label for="floatingInputValue2" class="text-dark">Telefone</label>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 d-flex justify-content-start gap-3">
+                            <div class="form-floating w-100">
+                                <textarea class="form-control my-3 text-dark" placeholder="Assunto"
+                                    id="floatingTextarea2"></textarea>
+                                <label for="floatingTextarea2" class="text-dark">Assunto</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-floating">
+                        <textarea class="form-control my-3 text-dark" placeholder="Sua mensagem" id="floatingTextarea3"
+                            style="height: 100px"></textarea>
+                        <label for="floatingTextarea3" class="text-dark">Mensagem</label>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="container border-top">
+            <p class="m-0">&copy; 2024 Laboratório Bootstrap. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>
